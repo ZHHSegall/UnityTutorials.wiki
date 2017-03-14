@@ -1,6 +1,6 @@
 **Overview:** Like physics, movement in 2D is seductive, but necessary for the first phase of GenderlessInGermany. Its worth knowing because it is the one place where GetComponent is unnecessary.  This tutorial illustrates old-fashioned keyboard movement, and includes a fancier technique where the camera remains on the player and the scene moves around.  Movement based on velocity can be found in the Unity tutorials and extends the basic ideas here.  The code is reasonably self-explanatory and is intentionally sparsely commented, asking you to research the details in the Unity documentation. 
 
-**Your Turn (Please do the following): **
+**Your Turn (Please do the following):**
 1. Open the project FetchTheBall.  Notice that the assets are organized into folders,  Scenes scripts and Sprites.  Its worth getting into the habit in order to keep things organized.  Select the scene Camera Static.  Run it and then use the arrow keys to move around.  Which sprite moves?  Open the script for OliverControl (which you will notice in the inspector is attached to Oliver.)  Notice that in the Start method, the transform attached to Oliver can be referenced without a GetComponent call. This is because the transform component is a bound variable in all components that can be rendered.  This makes sense because updating position on the screen needs to happen as quickly as it can. 
 
 2. Notice that a transform’s position is a Vector3 object, even in 2D (where the ‘z’ position should be set to zero).  Try changing the initial position of Oliver.
