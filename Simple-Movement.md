@@ -18,4 +18,5 @@
 8. A challenge… what happens if the both Oliver and the Ball can move based on keystrokes?  What happens when the camera is trained on one of them?
 
 **Exploring More in Unity:** check out Velocity which produces an entirely different kind of movement.
+
 **Object Oriented Wrap Up:** Two subtle ideas were introduced here: (1) public variables like transform, (2) Static classes that you simply call upon for information, but that you cannot instantiate. 
