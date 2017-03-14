@@ -4,7 +4,8 @@ This tutorial also shows you how to create scenes, objects, and their components
 
 **Your Turn (Please do the following):** It is  assumed you have installed a version of Unity on your computer and understand how the development environment is organized. (See ‘Navigating the Environment’)
 
-1. Create a 2D project in your personal space called OliverAndFriends
+1. Create a 2D project in your personal space called OliverAndFriends.
+![Create Project Image](UnityTutorials/Wiki Images/Create Project.jpg)
 2. Your Unity project has an untitled scene and a main camera in that scene. Locate the Hierarchy panel, right click the Untitled scene, and save it as ‘OliverInSpace’ in your assets folder. This hierarchy is a ‘has-a’ hierarchy.  A project has a collection of scenes, each of which has game objects, each of which has components. Add another scene, save it, and notice your assets folder now contains two scenes. Go to your operating system and look at the folder that contains your project.  In the Unity3D environment, remove the second scene from both the hierarchy and the assets(There is a way to duplicate a scene. See if you can figure it out.).  
 3. Click on the OliverInSpace icon in the Asset panel. Notice that the inspector shows you the details of the scene – there aren’t any yet.  But the scene does have one component: the main camera.  Click on the main camera component in the hierarchy and see its components in the inspector.  Figure out how to change the background color.   Notice that the projection is Orthographic.  This is helpful, but not necessary for 2D.  See the the Unity3D reference materials for more information.
 4. Add a 2D Object (sprite) to the scene via the create button in the hierarchy window.
