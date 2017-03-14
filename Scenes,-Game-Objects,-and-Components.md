@@ -1,5 +1,3 @@
-# **Don't Use this Tutorial, Project FetchTheBall is currently missing scripts.**
-
 **Overview:** This is an introduction to basic building blocks of Unity3D:  the scene, game object and  component.   It also demonstrates the fundamental idea of  object-oriented programming (OOP), that a software system is made up of a set of modules called objects. When code is executed, instances of those objects are created, manipulated, referenced for information and (in well-written code) destroyed when no longer needed.  Think of an object as a blueprint and an instance as an actual implementation of that blueprint. OOP provides organizational mechanisms to help the programmer manage complexity of both how parts of the code interact, and how efficiently the code can be executed. OOP is a great example of modular design: complex code is broken up into self-contained, small objects. 
 
 This tutorial also shows you how to create scenes, objects, and their components. More thorough treatment of these ideas can be found in the Unity3D [Overview](https://docs.unity3d.com/Manual/UnityOverview.html) and [2D overview](https://docs.unity3d.com/Manual/Unity2D.html).
