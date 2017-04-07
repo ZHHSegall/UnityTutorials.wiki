@@ -1,6 +1,6 @@
 # Welcome to the Grinnell Unity Tutorials wiki!
 
-# Visit and edit this [list | Important Tutorial Topics Ideas] of ideas.
+# Visit and edit this [[list | Important Tutorial Topics Ideas]] of ideas.
 
 ## Tutorials
  1. [[Unity Conceptual Framework | Unity Conceptual Framework]]: Explains general structure and basic concepts used in Unity
