@@ -1,11 +1,8 @@
-The current tutorial concepts are rather undeveloped.
-
 TODO:
-*Add to and finish listing as many possible unity skills What technologies do the people working on the map this summer need to complete their project?
-
-*Prioritize and limit the topics for the tutorials
-
-*Make solid tutorial outlines
+* Add to and finish listing as many possible unity skills What technologies do the people working on the map this summer need to complete their project?
+* Prioritize and limit the topics for the tutorials
+* Make solid tutorial outlines
+* Apply CodeDojoSV Tutorials (in a link at the bottom) to our tutorials. They seem excellent. 
 
 Some Basic Concepts:
 
